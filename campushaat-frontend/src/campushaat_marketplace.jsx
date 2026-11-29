@@ -48,8 +48,9 @@ const CampusHaatLogo = ({ className = "h-10" }) => (
     className={className}
     aria-label="CampusHaat Logo"
   >
-  
+
     {/* Left Person Silhouette (Forest Green #1B4D2E) */}
+    
     <circle cx="126" cy="24" r="11" fill="#1B4D2E" />
     <path
       d="M104 54C104 42.5 113.5 36 125.5 36C133.5 36 139.5 39.2 143 44.5L135 50.5C132.5 47.2 129.2 45.5 125 45.5C118 45.5 113 50.5 113 57.5C113 60 113.7 62.2 114.8 64L106.5 67.5C104.9 63.6 104 59 104 54Z"
