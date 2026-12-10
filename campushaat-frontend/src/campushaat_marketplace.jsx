@@ -79,6 +79,7 @@ const CampusHaatLogo = ({ className = "h-10" }) => (
     
       d="M140 43C148 33 163 32 173 39L176 35L180 46L168 46L170.5 42.5C162 37.5 151 38.5 145 46.5L140 43Z"
       fill="#2F5D3A"
+      
     />
 
     {/* Bottom Exchange Arrow (Right -> Left) */}
