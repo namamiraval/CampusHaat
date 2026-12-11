@@ -79,10 +79,12 @@ const CampusHaatLogo = ({ className = "h-10" }) => (
     
       d="M140 43C148 33 163 32 173 39L176 35L180 46L168 46L170.5 42.5C162 37.5 151 38.5 145 46.5L140 43Z"
       fill="#2F5D3A"
-      
+
     />
 
+
     {/* Bottom Exchange Arrow (Right -> Left) */}
+    
     <path
       d="M180 51C172 61 157 62 147 55L144 59L140 48L152 48L149.5 51.5C158 56.5 169 55.5 175 47.5L180 51Z"
       fill="#4F8F52"
