@@ -95,11 +95,12 @@ const CampusHaatLogo = ({ className = "h-10" }) => (
     {/* Pill Border with Top Gap for Figures */}
 
     <path
-    
+
       d="M96 58H52C31.0132 58 14 73.2223 14 92C14 110.778 31.0132 108 52 108H268C288.987 108 306 110.778 306 92C306 73.2223 288.987 58 268 58H224"
       stroke="#2F5D3A"
       strokeWidth="3.5"
       strokeLinecap="round"
+      
     />
 
     {/* Brand Typography: Campus (Forest Green) + Haat (Campus Green) */}
