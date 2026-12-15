@@ -100,8 +100,9 @@ const CampusHaatLogo = ({ className = "h-10" }) => (
       stroke="#2F5D3A"
       strokeWidth="3.5"
       strokeLinecap="round"
-      
+
     />
+
 
     {/* Brand Typography: Campus (Forest Green) + Haat (Campus Green) */}
     <text
