@@ -107,8 +107,9 @@ const CampusHaatLogo = ({ className = "h-10" }) => (
     {/* Brand Typography: Campus (Forest Green) + Haat (Campus Green) */}
 
     <text
-    
+
       x="160"
+      
       y="94"
       textAnchor="middle"
       fontFamily="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
