@@ -109,8 +109,9 @@ const CampusHaatLogo = ({ className = "h-10" }) => (
     <text
 
       x="160"
-      
+
       y="94"
+      
       textAnchor="middle"
       fontFamily="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
       fontWeight="800"
